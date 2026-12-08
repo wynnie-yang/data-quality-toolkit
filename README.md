@@ -17,6 +17,8 @@ Researchers and analysts need to identify unexpected values before reporting or 
 
 ## Demo
 
+[Try the live demo](https://wynnie-yang-data-quality-toolkit.streamlit.app/) with synthetic customer, survey, and transaction data.
+
 For a synthetic-only demo, run `streamlit run app/demo.py` from the repository root. This is also the entry point for Streamlit Community Cloud. The local app setup below includes CSV and Excel uploads.
 
 The screenshots show the local app using fictional records.
