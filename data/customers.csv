@@ -1,0 +1,13 @@
+customer_id,name,email,joined,country,annual_spend
+0001,Avery Example,avery@example.test,2025-01-03,SE,110
+0002,Blair Example,blair@example.test,2025-01-04,SE,130
+0003,Casey Example,casey@example.test,2025-01-05,NO,120
+0004,Drew Example,drew@example.test,2025-01-06,DK,128
+0005,Ellis Example,invalid-email,2025-02-31,SE,125
+0006,Finley Example,finley@example.test,2025-01-08,SE,95
+0007,Gray Example,gray@example.test,09/01/2025,FI,118
+0007,Gray Example,gray@example.test,09/01/2025,FI,118
+0008,Harper Example,,2025-01-10,SE,127
+0009,Indigo Example,indigo@example.test,2025-01-11,  SE  ,115
+0010,Jules Example,jules@example.test,2025-01-12,NO,5100
+,Kai Example,kai@example.test,2025-01-13,FI,139
